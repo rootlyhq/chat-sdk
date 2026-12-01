@@ -21,7 +21,7 @@ gem "chat_sdk-state-mysql", path: "chat_sdk-state-mysql"
 
 group :development, :test do
   gem "rspec", "~> 3.13"
-  gem "webmock", "~> 3.34"
+  gem "webmock", "~> 3.42"
   gem "rack-test", "~> 2.3"
   gem "standard", "~> 1.57", require: false
   gem "rubocop-rspec", "~> 3.0", require: false
