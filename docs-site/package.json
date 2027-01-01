@@ -14,7 +14,7 @@
     "@icons-pack/react-simple-icons": "^13.16.0",
     "cnfast": "^0.2.0",
     "fumadocs-core": "^16.19.7",
-    "fumadocs-mdx": "15.6.4",
+    "fumadocs-mdx": "16.1.7",
     "fumadocs-ui": "npm:@fumadocs/base-ui@16.19.7",
     "geist": "^1.9.2",
     "lucide-react": "^1.82.0",
