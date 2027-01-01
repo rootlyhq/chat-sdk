@@ -111,7 +111,7 @@ PATH
   remote: chat_sdk
   specs:
     chat_sdk (1.4.0)
-      commonmarker (~> 2.0)
+      commonmarker (>= 2, < 4)
       zeitwerk (~> 2.6)
 
 GEM
@@ -122,12 +122,12 @@ GEM
     ast (2.4.3)
     base64 (0.3.0)
     bigdecimal (4.1.3)
-    commonmarker (2.10.1-aarch64-linux)
-    commonmarker (2.10.1-aarch64-linux-musl)
-    commonmarker (2.10.1-arm64-darwin)
-    commonmarker (2.10.1-x86_64-darwin)
-    commonmarker (2.10.1-x86_64-linux)
-    commonmarker (2.10.1-x86_64-linux-musl)
+    commonmarker (3.1.0-aarch64-linux)
+    commonmarker (3.1.0-aarch64-linux-musl)
+    commonmarker (3.1.0-arm64-darwin)
+    commonmarker (3.1.0-x86_64-darwin)
+    commonmarker (3.1.0-x86_64-linux)
+    commonmarker (3.1.0-x86_64-linux-musl)
     connection_pool (3.0.2)
     crack (1.0.1)
       bigdecimal
