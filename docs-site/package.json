@@ -16,12 +16,12 @@
     "fumadocs-core": "^16.19.7",
     "fumadocs-mdx": "15.6.4",
     "fumadocs-ui": "npm:@fumadocs/base-ui@16.19.7",
-    "geist": "^1.9.2",
-    "lucide-react": "^1.82.0",
-    "next": "^16.4.6",
+    "geist": "^1.10.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "shiki": "^4.3.1"
+    "shiki": "^4.8.3"
   },
   "overrides": {
     "postcss": "$postcss",
@@ -30,11 +30,11 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@types/mdx": "^2.0.14",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "oxlint": "^1.95.0",
-    "postcss": "^8.5.34",
+    "oxlint": "^1.100.0",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.2",
     "typescript": "~5.8"
   }
