@@ -36,6 +36,6 @@
     "oxlint": "^1.95.0",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.2",
-    "typescript": "~5.8"
+    "typescript": "~7.1"
   }
 }
