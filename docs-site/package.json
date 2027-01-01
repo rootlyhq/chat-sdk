@@ -13,7 +13,7 @@
   "dependencies": {
     "@icons-pack/react-simple-icons": "^13.16.0",
     "cnfast": "^0.2.0",
-    "fumadocs-core": "^16.19.7",
+    "fumadocs-core": "^17.0.7",
     "fumadocs-mdx": "15.6.4",
     "fumadocs-ui": "npm:@fumadocs/base-ui@16.19.7",
     "geist": "^1.9.2",
